@@ -293,8 +293,8 @@ LOCATION:Estadio Monumental David Arellano
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cobresal vs Colo Colo
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
 UID:401850708@jebusrf
 DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
  io: Estadio El Cobre\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io
@@ -400,5 +400,24 @@ DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Monu
  mental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.i
  o/Colo-ColoWebCal/
 LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:O'Higgins vs Colo Colo
+DTSTART:20261202T220000Z
+DTEND:20261203T000000Z
+UID:401936515@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio El T
+ eniente\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWeb
+ Cal/
+LOCATION:Estadio El Teniente
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs O'Higgins
+DTSTART:20261210T210000Z
+DTEND:20261210T230000Z
+UID:401936533@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Por confirma
+ r\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Por confirmar
 END:VEVENT
 END:VCALENDAR
