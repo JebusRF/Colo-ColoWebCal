@@ -416,8 +416,8 @@ SUMMARY:Colo Colo vs O'Higgins
 DTSTART:20261210T210000Z
 DTEND:20261210T230000Z
 UID:401936533@jebusrf
-DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Por confirma
- r\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWebCal/
-LOCATION:Por confirmar
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Fisc
+ al\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Fiscal
 END:VEVENT
 END:VCALENDAR
