@@ -1,6 +1,438 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//JebusRF Colo-Colo WebCal//
+X-WR-CALDESC:Calendario automático de Colo-Colo
+X-WR-CALNAME:Colo-Colo WebCal
+BEGIN:VEVENT
+SUMMARY:La Serena vs Colo Colo
+DTSTART:20250216T150000Z
+DTEND:20250216T170000Z
+UID:731066@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio La Portada\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.
+ io/Colo-ColoWebCal/
+LOCATION:Estadio La Portada
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs O'Higgins
+DTSTART:20250224T230000Z
+DTEND:20250225T010000Z
+UID:731074@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Huachipato vs Colo Colo
+DTSTART:20250302T150000Z
+DTEND:20250302T170000Z
+UID:731083@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Huachipato-CAP Acero\n\nFuente: ESPN Core API\n\nhttps://jebus
+ rf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Huachipato-CAP Acero
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Everton CD
+DTSTART:20250309T233000Z
+DTEND:20250310T013000Z
+UID:731089@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Palestino
+DTSTART:20250327T211500Z
+DTEND:20250327T231500Z
+UID:731104@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Coquimbo Unido
+DTSTART:20250426T200000Z
+DTEND:20250426T220000Z
+UID:731129@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deportes Limache vs Colo Colo
+DTSTART:20250502T200000Z
+DTEND:20250502T220000Z
+UID:731142@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Lucio Fariña Fernández\n\nFuente: ESPN Core API\n\nhttps://j
+ ebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Lucio Fariña Fernández
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Ñublense
+DTSTART:20250519T220000Z
+DTEND:20250520T000000Z
+UID:731150@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Unión Española
+DTSTART:20250524T213000Z
+DTEND:20250524T233000Z
+UID:731156@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unión La Calera vs Colo Colo
+DTSTART:20250601T213000Z
+DTEND:20250601T233000Z
+UID:731167@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Municipal Nicolás Chahuán\n\nFuente: ESPN Core API\n\nhttps:
+ //jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Municipal Nicolás Chahuán
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deportes Iquique vs Colo Colo
+DTSTART:20250613T000000Z
+DTEND:20250613T020000Z
+UID:731121@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Tierra de Campeones Ramón Estay Saavedra\n\nFuente: ESPN Core
+  API\n\nhttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Tierra de Campeones Ramón Estay Saavedra
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Cobresal
+DTSTART:20250617T220000Z
+DTEND:20250618T000000Z
+UID:731168@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Audax Italiano vs Colo Colo
+DTSTART:20250622T190000Z
+DTEND:20250622T210000Z
+UID:731176@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Municipal de La Florida\n\nFuente: ESPN Core API\n\nhttps://je
+ busrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Municipal de La Florida
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Universidad Católica vs Colo Colo
+DTSTART:20250706T190000Z
+DTEND:20250706T210000Z
+UID:731102@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Santa Laura-Universidad SEK\n\nFuente: ESPN Core API\n\nhttps:
+ //jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Santa Laura-Universidad SEK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Universidad de Chile vs Colo Colo
+DTSTART:20250712T190000Z
+DTEND:20250712T210000Z
+UID:731118@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Nacional Julio Martínez Prádanos\n\nFuente: ESPN Core API\n
+ \nhttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Nacional Julio Martínez Prádanos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs La Serena
+DTSTART:20250719T190000Z
+DTEND:20250719T210000Z
+UID:731191@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:O'Higgins vs Colo Colo
+DTSTART:20250727T163000Z
+DTEND:20250727T183000Z
+UID:731195@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Jorge Silva Valenzuela\n\nFuente: ESPN Core API\n\nhttps://jebusrf.git
+ hub.io/Colo-ColoWebCal/
+LOCATION:Jorge Silva Valenzuela
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Huachipato
+DTSTART:20250803T190000Z
+DTEND:20250803T210000Z
+UID:731201@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everton CD vs Colo Colo
+DTSTART:20250810T163000Z
+DTEND:20250810T183000Z
+UID:731210@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Sausalito\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.i
+ o/Colo-ColoWebCal/
+LOCATION:Estadio Sausalito
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Universidad Católica
+DTSTART:20250816T190000Z
+DTEND:20250816T210000Z
+UID:731217@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Palestino vs Colo Colo
+DTSTART:20250822T190000Z
+DTEND:20250822T210000Z
+UID:731229@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Municipal de La Cisterna\n\nFuente: ESPN Core API\n\nhttps://j
+ ebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Municipal de La Cisterna
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Universidad de Chile
+DTSTART:20250831T190000Z
+DTEND:20250831T210000Z
+UID:731232@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Deportes Iquique
+DTSTART:20250926T220000Z
+DTEND:20250927T000000Z
+UID:731241@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coquimbo Unido vs Colo Colo
+DTSTART:20251019T153000Z
+DTEND:20251019T173000Z
+UID:731249@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Francisco Sánchez Rumoroso\n\nFuente: ESPN Core API\n\nhttps://jebusr
+ f.github.io/Colo-ColoWebCal/
+LOCATION:Francisco Sánchez Rumoroso
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Deportes Limache
+DTSTART:20251027T210000Z
+DTEND:20251027T230000Z
+UID:731257@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Nacional Julio Martínez Prádanos\n\nFuente: ESPN Core API\n
+ \nhttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Nacional Julio Martínez Prádanos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ñublense vs Colo Colo
+DTSTART:20251101T210000Z
+DTEND:20251101T230000Z
+UID:731271@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Municipal Nelson Oyarzún Arenas\n\nFuente: ESPN Core API\n\nh
+ ttps://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Municipal Nelson Oyarzún Arenas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unión Española vs Colo Colo
+DTSTART:20251108T180000Z
+DTEND:20251108T200000Z
+UID:731278@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Santa Laura-Universidad SEK\n\nFuente: ESPN Core API\n\nhttps:
+ //jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Santa Laura-Universidad SEK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Unión La Calera
+DTSTART:20251123T233000Z
+DTEND:20251124T013000Z
+UID:731281@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cobresal vs Colo Colo
+DTSTART:20251128T213000Z
+DTEND:20251128T233000Z
+UID:731289@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio El Cobre\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io
+ /Colo-ColoWebCal/
+LOCATION:Estadio El Cobre
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Audax Italiano
+DTSTART:20251207T210000Z
+DTEND:20251207T230000Z
+UID:731296@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Primera División de Chile\n\nEstad
+ io: Estadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://
+ jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Deportes Limache
+DTSTART:20250130T230000Z
+DTEND:20250131T010000Z
+UID:730994@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Monu
+ mental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.i
+ o/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Santiago Wanderers vs Colo Colo
+DTSTART:20250203T210000Z
+DTEND:20250203T230000Z
+UID:731323@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Elí
+ as Figueroa Brander\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/
+ Colo-ColoWebCal/
+LOCATION:Estadio Elías Figueroa Brander
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Unión San Felipe
+DTSTART:20250212T230000Z
+DTEND:20250213T010000Z
+UID:731325@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Monu
+ mental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.i
+ o/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unión San Felipe vs Colo Colo
+DTSTART:20250323T210000Z
+DTEND:20250323T230000Z
+UID:731355@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Muni
+ cipal Nicolás Chahuán\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github
+ .io/Colo-ColoWebCal/
+LOCATION:Estadio Municipal Nicolás Chahuán
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Santiago Wanderers
+DTSTART:20250407T000000Z
+DTEND:20250407T020000Z
+UID:731371@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Monu
+ mental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.i
+ o/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deportes Limache vs Colo Colo
+DTSTART:20250510T190000Z
+DTEND:20250510T210000Z
+UID:731382@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Luci
+ o Fariña Fernández\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io
+ /Colo-ColoWebCal/
+LOCATION:Estadio Lucio Fariña Fernández
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Universidad de Chile
+DTSTART:20250914T180000Z
+DTEND:20250914T200000Z
+UID:729468@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Supercopa de Chile\n\nEstadio: Esta
+ dio La Portada\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-
+ ColoWebCal/
+LOCATION:Estadio La Portada
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atlético Bucaramanga vs Colo Colo
+DTSTART:20250402T003000Z
+DTEND:20250402T023000Z
+UID:734774@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: E
+ stadio Américo Montanini\n\nFuente: ESPN Core API\n\nhttps://jebusrf.gith
+ ub.io/Colo-ColoWebCal/
+LOCATION:Estadio Américo Montanini
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Fortaleza
+DTSTART:20250411T000000Z
+DTEND:20250411T020000Z
+UID:734789@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: E
+ stadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebus
+ rf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Racing Club
+DTSTART:20250423T003000Z
+DTEND:20250423T023000Z
+UID:734814@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: E
+ stadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebus
+ rf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fortaleza vs Colo Colo
+DTSTART:20250507T003000Z
+DTEND:20250507T023000Z
+UID:734825@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: C
+ astelão\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWe
+ bCal/
+LOCATION:Castelão
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Racing Club vs Colo Colo
+DTSTART:20250515T003000Z
+DTEND:20250515T023000Z
+UID:734840@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: P
+ residente Perón (Cilindro de Avellaneda)\n\nFuente: ESPN Core API\n\nhttp
+ s://jebusrf.github.io/Colo-ColoWebCal/
+LOCATION:Presidente Perón (Cilindro de Avellaneda)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Atlético Bucaramanga
+DTSTART:20250530T003000Z
+DTEND:20250530T023000Z
+UID:734863@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: CONMEBOL Libertadores\n\nEstadio: E
+ stadio Monumental David Arellano\n\nFuente: ESPN Core API\n\nhttps://jebus
+ rf.github.io/Colo-ColoWebCal/
+LOCATION:Estadio Monumental David Arellano
+END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deportes Limache vs Colo Colo
 DTSTART:20260131T150000Z
