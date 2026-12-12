@@ -420,4 +420,14 @@ DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio Fisc
  al\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWebCal/
 LOCATION:Estadio Fiscal
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Colo Colo vs Universidad de Chile
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+UID:401940759@jebusrf
+DESCRIPTION:Club: Colo-Colo\n\nTorneo: Copa Chile\n\nEstadio: Estadio El T
+ eniente\n\nFuente: ESPN Core API\n\nhttps://jebusrf.github.io/Colo-ColoWeb
+ Cal/
+LOCATION:Estadio El Teniente
+END:VEVENT
 END:VCALENDAR
